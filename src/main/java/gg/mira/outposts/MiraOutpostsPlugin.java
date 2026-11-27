@@ -78,7 +78,7 @@ public final class MiraOutpostsPlugin extends JavaPlugin {
         resolveBoostersApi();
         getServer().getScheduler().runTaskTimer(this, this::tick, 20L, 20L);
 
-        getLogger().info("MiraOutposts v" + getPluginMeta().getVersion()
+        getLogger().info("MiraOutposts v" + getDescription().getVersion()
                 + " enabled with " + outposts.size() + " outpost(s).");
     }
 
