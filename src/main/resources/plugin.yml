@@ -1,7 +1,7 @@
 name: MiraOutposts
 version: 0.2.6
 main: gg.mira.outposts.MiraOutpostsPlugin
-api-version: '1.21'
+api-version: '1.18'
 author: FiveSOCE
 description: FAWE-defined scheduled faction capture events with GUI administration and live boss bars.
 depend: [MiraCore, MiraFactions, FastAsyncWorldEdit]
