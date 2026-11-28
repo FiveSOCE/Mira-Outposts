@@ -44,10 +44,10 @@ public final class FaweSelectionService {
 
         return SelectionResult.success(new SelectionBounds(
                 world.getName(),
-                Math.min(min.x(), max.x()),
-                Math.max(min.x(), max.x()),
-                Math.min(min.z(), max.z()),
-                Math.max(min.z(), max.z())
+                Math.min(min.getBlockX(), max.getBlockX()),
+                Math.max(min.getBlockX(), max.getBlockX()),
+                Math.min(min.getBlockZ(), max.getBlockZ()),
+                Math.max(min.getBlockZ(), max.getBlockZ())
         ));
     }
 
