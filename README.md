@@ -1,3 +1,8 @@
+# MiraOutposts
+
+FAWE-defined scheduled faction capture events with GUI administration and live boss bars.
+
+The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
 
 ## Downloads and compatibility
 
