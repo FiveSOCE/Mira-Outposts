@@ -7,6 +7,7 @@ group = "gg.mira"
 version = "0.2.6"
 
 repositories {
+    maven("https://maven.enginehub.org/repo/")
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
 }
@@ -56,7 +57,7 @@ val bytecodeJavaVersion = providers.gradleProperty("bytecodeJavaVersion").map(St
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:${paperApiVersion.get()}")
-    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit:2.15.3")
+    compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.2.12")
     compileOnly(files(miraCoreJar))
     compileOnly(files(miraFactionsJar))
 }
