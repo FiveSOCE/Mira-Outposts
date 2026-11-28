@@ -350,7 +350,7 @@ public final class OutpostGuiService {
         ItemStack item = new ItemStack(material);
         ItemMeta meta = item.getItemMeta();
         meta.displayName(Component.text(name));
-        if (lore.length > 0) meta.lore(Arrays.stream(lore).map(Component::text).toList());
+        if (lore.length > 0) meta.lore(Arrays.stream(lore).map(line -> (Component) Component.text(line)).toList());
         item.setItemMeta(meta);
         return item;
     }
