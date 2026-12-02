@@ -3,7 +3,7 @@ import java.security.MessageDigest
 
 plugins { java }
 
-group = "gg.mira"
+group = "gg.valkyria"
 version = "0.2.6"
 
 repositories {
@@ -69,4 +69,4 @@ tasks.withType<JavaCompile>().configureEach {
     options.release.set(bytecodeJavaVersion.get())
 }
 
-tasks.jar { archiveFileName.set("MiraOutposts-${project.version}.jar") }
+tasks.jar { archiveFileName.set("ValkyriaOutposts_1.21.11-26.3.jar") }

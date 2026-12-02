@@ -1,4 +1,4 @@
-# MiraOutposts
+# ValkyriaOutposts
 
 FAWE-defined scheduled faction capture events with GUI administration and live boss bars.
 
@@ -6,14 +6,14 @@ FAWE-defined scheduled faction capture events with GUI administration and live b
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraOutposts_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Outposts/releases/download/dev-1.18.2/MiraOutposts_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Outposts/releases) |
+| **Paper 1.18.2** | 17 | `MiraOutposts_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Outposts/releases/download/dev-1.18.2/MiraOutposts_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaOutposts_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Outposts/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Outposts/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Outposts) · [All releases](https://github.com/FiveSOCE/Mira-Outposts/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Outposts/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Outposts) · [All releases](https://github.com/FiveSOCE/Valkyria-Outposts/releases)
 
 ## Requirements
 
@@ -205,4 +205,8 @@ Old v0.1.x radius-based outposts are converted to equivalent rectangular X/Z reg
 
 | Command | Purpose |
 | --- | --- |
-| `/outpost` | Open and manage MiraOutposts |
+| `/outpost` | Open and manage ValkyriaOutposts |
+
+## Migration compatibility
+
+Legacy Java API and event classes, permission nodes, capture regions, faction ownership and rotation data remain supported. Existing files are copied without overwriting destination files. Conflicting initial outpost databases block migration. Back up both directories and never install both JARs. Verify capture regions and rotations on staging.

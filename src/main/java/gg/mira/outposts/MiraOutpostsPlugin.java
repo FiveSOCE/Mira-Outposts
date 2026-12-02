@@ -23,7 +23,7 @@ import java.io.IOException;
 import java.lang.reflect.Method;
 import java.util.*;
 
-public final class MiraOutpostsPlugin extends JavaPlugin {
+public class MiraOutpostsPlugin extends JavaPlugin {
     public static final List<ChannelExample> CHANNELS = List.of(
             new ChannelExample("xp", Material.EXPERIENCE_BOTTLE, "XP multiplier", "Used by XP-aware Mira integrations."),
             new ChannelExample("mob_drops", Material.ROTTEN_FLESH, "Mob drops", "Multiplier channel for mob-drop rewards."),
@@ -78,7 +78,7 @@ public final class MiraOutpostsPlugin extends JavaPlugin {
         resolveBoostersApi();
         getServer().getScheduler().runTaskTimer(this, this::tick, 20L, 20L);
 
-        getLogger().info("MiraOutposts v" + getPluginMeta().getVersion()
+        getLogger().info("ValkyriaOutposts v" + getPluginMeta().getVersion()
                 + " enabled with " + outposts.size() + " outpost(s).");
     }
 
@@ -658,7 +658,7 @@ public final class MiraOutpostsPlugin extends JavaPlugin {
     void msg(CommandSender sender, String raw) { core.messages().send(sender, raw); }
 
     void broadcast(String raw) {
-        String prefixed = "&5&lMira &8&l>> &r" + raw;
+        String prefixed = "&5&lValkyria &8&l>> &r" + raw;
         for (Player player : Bukkit.getOnlinePlayers()) core.messages().send(player, prefixed);
         core.messages().send(Bukkit.getConsoleSender(), prefixed);
     }

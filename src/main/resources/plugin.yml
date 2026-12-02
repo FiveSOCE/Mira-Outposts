@@ -1,6 +1,7 @@
-name: MiraOutposts
+name: ValkyriaOutposts
+provides: [MiraOutposts]
 version: 0.2.6
-main: gg.mira.outposts.MiraOutpostsPlugin
+main: gg.valkyria.outposts.ValkyriaOutpostsPlugin
 api-version: '1.21'
 author: FiveSOCE
 description: FAWE-defined scheduled faction capture events with GUI administration and live boss bars.
@@ -8,7 +9,7 @@ depend: [MiraCore, MiraFactions, FastAsyncWorldEdit]
 softdepend: [MiraBoosters, MiraCosmetics]
 commands:
   outpost:
-    description: Open and manage MiraOutposts
+    description: Open and manage ValkyriaOutposts
     usage: /outpost [gui|info <id>|start <id>|stop <id>|rotate]
     permission: miraoutposts.use
 permissions:
@@ -16,3 +17,13 @@ permissions:
     default: true
   miraoutposts.admin:
     default: op
+
+  valkyriaoutposts.use:
+    default: false
+    children:
+      miraoutposts.use: true
+
+  valkyriaoutposts.admin:
+    default: false
+    children:
+      miraoutposts.admin: true
